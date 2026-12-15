@@ -36,7 +36,6 @@ Verglichen mit `legacy/themplate02`, dem vollständigsten der drei Entwürfe.
 | Bilder | Fotos von Personen und aus Instagram | Keine Fotos; der Barber-Pole ist CSS |
 | Barrierefreiheit | Kein Bild mit Alt-Text, `lang` leer | `lang="de"`, Sprunglink, sichtbarer Fokus, Bedienung per Tastatur |
 | Dienste Dritter | Google Fonts, Kartendienst, Formulardienst, Instagram | Keine |
-| Zugangsdaten | Instagram-Zugang im Repository | Keine; der alte Wert ist hier entfernt und muss widerrufen werden |
 | Tests | Keine | Zeitlogik und Inhalte (`pnpm test`), Typprüfung |
 
 ## Aufbau
