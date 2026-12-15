@@ -11,4 +11,6 @@ permissions: { contents: read, deployments: write, pull-requests: read, id-token
 jobs:
   deploy:
     uses: devUgur/uguroezdamar.com/.github/workflows/project-deploy.yml@env-v2
+    # Variables come from the platform's vault: the run shows GitHub's signature, no secret lives in this repository.
+    with: { vault: "https://api-dev.uguroezdamar.com" }
     secrets: inherit
