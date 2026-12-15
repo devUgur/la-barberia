@@ -1,0 +1,4 @@
+{
+  "$schema": "https://api.uguroezdamar.com/schemas/platform.json",
+  "apps": [{ "id": "site", "path": ".", "kind": "static", "target": "cloudflare-workers" }]
+}
