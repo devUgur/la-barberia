@@ -6,5 +6,6 @@
 - Alles, was von Uhrzeit oder Öffnungszeiten abhängt, gehört nach `src/lib/schedule.ts` und bekommt einen Test.
 - Nur die Tokens aus `app/globals.css`; bewegt wird nur der Barber-Pole.
 - Gearbeitet wird auf `dev`; vor jedem Push `pnpm check` und `pnpm build`.
+- Von Hand ausliefern nur mit Profil: `pnpm exec wrangler deploy --env dev --profile uguroezdamar`. Ohne Profil landet die Seite im Standardkonto des Rechners.
 - Keine Zugangsdaten im Repository.
 - Einbetten dürfen die Demo nur das Portfolio und seine Vorschauen (`frame-ancestors` in `public/_headers`).
