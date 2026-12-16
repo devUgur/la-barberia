@@ -87,7 +87,7 @@ export function Booking() {
   );
 
   return (
-    <form ref={form} noValidate onSubmit={onSubmit}>
+    <form method="post" ref={form} noValidate onSubmit={onSubmit}>
       <section className="bg-bottle text-white">
         <div className="mx-auto grid max-w-6xl grid-cols-[2rem_1fr] gap-5 px-5 pb-12 pt-4 sm:grid-cols-[5rem_1fr] sm:gap-12 sm:px-8 sm:pb-20 sm:pt-8">
           <BarberPole />
